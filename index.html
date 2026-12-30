@@ -33,19 +33,23 @@ a{color:#CDB38B}a:hover{color:#EFE3CC}
 .qa[open] summary::after{transform:translateY(-30%) rotate(225deg)}
 .qa summary:hover{color:#EFE3CC}
 .qa p{margin:0 0 26px;max-width:620px;color:#A9A49A}
+.mqi{animation:mq 60s linear infinite}@keyframes mq{to{transform:translateX(-50%)}}
+.baov:focus-visible{opacity:1!important;background:transparent;outline:2px solid #CDB38B;outline-offset:-2px}
+.baov::-webkit-slider-thumb{width:64px;height:100%}
 .ph img{transition:transform 1.6s cubic-bezier(.2,.7,.1,1)}.ph:hover img{transform:scale(1.04)}
 input[type=range]{-webkit-appearance:none;appearance:none;background:transparent}
 input[type=range]::-webkit-slider-runnable-track{height:2px;background:rgba(205,179,139,.35)}
 input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:44px;height:44px;margin-top:-21px;border-radius:50%;background:#CDB38B;border:6px solid #08090A;box-shadow:0 0 0 1px #CDB38B}
 :focus-visible{outline:2px solid #CDB38B;outline-offset:3px}
 @media (max-width: 720px){.navlinks{display:none!important}.herobtn{width:100%;justify-content:space-between;white-space:nowrap;padding:20px 24px!important;font-size:16px!important}.fab{left:16px;right:16px;bottom:16px;justify-content:center}}
-@media (prefers-reduced-motion: reduce){.fab{animation:none}.heroimg,.in1,.in2,.in3,.rv,.cta::after{animation:none}.cta::after{display:none}}
+@media (prefers-reduced-motion: reduce){.mqi{animation:none}.fab{animation:none}.heroimg,.in1,.in2,.in3,.rv,.cta::after{animation:none}.cta::after{display:none}}
 </style>
 </head>
 <body>
 
 <div style="background: #08090A; color: #E9E6E0; font-family: 'Inter Tight', system-ui, sans-serif; font-weight: 300; font-size: 17px; line-height: 1.6">
 
+<div class="ribbon" style="position: relative; z-index: 30; background: #CDB38B; color: #08090A; font-size: 13px; text-align: center; padding: 10px 16px; letter-spacing: .02em">Demo strony od tok1o studio · <a href="https://ig.me/m/tok1o.studio" style="color: #08090A; font-weight: 500; text-decoration: underline; text-underline-offset: 3px">Chcę taką stronę dla swojej firmy →</a></div>
 <section id="top" style="position: relative; min-height: 860px; overflow: hidden; display: flex; flex-direction: column">
 <img class="heroimg" src="assets/hero.jpg" alt="Czarne auto w ciemnym boksie pod liniami światła" style="position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 62%">
 <div style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(8,9,10,.92) 0%, rgba(8,9,10,.55) 45%, rgba(8,9,10,.15) 100%)" aria-hidden="true"></div>
@@ -84,6 +88,9 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:44px;heigh
 </section>
 
 
+<div class="mq" aria-hidden="true" style="overflow: hidden; border-bottom: 1px solid rgba(233,230,224,.08); padding: 28px 0">
+<div class="mqi x" style="display: flex; gap: 56px; width: max-content; font-size: 15px; letter-spacing: .3em; text-transform: uppercase; color: #6F6A62; white-space: nowrap"><span>Korekta lakieru</span><span style="color: #CDB38B">◆</span><span>Powłoki ceramiczne</span><span style="color: #CDB38B">◆</span><span>Folia PPF</span><span style="color: #CDB38B">◆</span><span>Pranie tapicerki</span><span style="color: #CDB38B">◆</span><span>Skóra i alcantara</span><span style="color: #CDB38B">◆</span><span>Korekta lakieru</span><span style="color: #CDB38B">◆</span><span>Powłoki ceramiczne</span><span style="color: #CDB38B">◆</span><span>Folia PPF</span><span style="color: #CDB38B">◆</span><span>Pranie tapicerki</span><span style="color: #CDB38B">◆</span><span>Skóra i alcantara</span><span style="color: #CDB38B">◆</span></div>
+</div>
 <section style="max-width: 1320px; margin: 0 auto; padding: 140px 32px 120px; display: flex; flex-wrap: wrap; gap: 64px; align-items: center">
 <p class="x rv" style="flex: 1 1 560px; min-width: 0; margin: 0; font-weight: 400; font-size: clamp(30px, 3.6vw, 52px); line-height: 1.15; letter-spacing: -.01em">Nie myjemy aut. Przywracamy im <span style="color: #CDB38B">dzień, w którym wyjechały z salonu.</span></p>
 <div class="ph rv" style="flex: 1 1 360px; min-width: 0; overflow: hidden; border-radius: 4px; aspect-ratio: 4 / 5">
@@ -103,11 +110,13 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:44px;heigh
 <img src="assets/after.jpg" alt="To samo wnętrze po czyszczeniu i pielęgnacji skóry" style="position: absolute; top: 0; left: 0; height: 100%; width: 200%; max-width: none; object-fit: cover" id="baImg">
 </div>
 <div style="position: absolute; top: 0; bottom: 0; left: 50%; width: 1px; background: #CDB38B" id="baLine" aria-hidden="true"></div>
+<div id="baKnob" style="position: absolute; top: 50%; left: 50%; width: 64px; height: 64px; margin: -32px 0 0 -32px; border-radius: 50%; background: rgba(8,9,10,.55); backdrop-filter: blur(8px); border: 1px solid #CDB38B; display: flex; align-items: center; justify-content: center; pointer-events: none" aria-hidden="true"><svg width="26" height="14" viewBox="0 0 26 14" fill="none" stroke="#CDB38B" stroke-width="1.5"><path d="M7 1 L1 7 L7 13 M19 1 L25 7 L19 13"/></svg></div>
 <span style="position: absolute; top: 24px; left: 24px; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: #E9E6E0">Po</span>
+<input id="ba" class="baov" type="range" min="4" max="96" value="50" aria-label="Porównanie przed i po" style="position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; cursor: ew-resize">
 <span style="position: absolute; top: 24px; right: 24px; font-size: 12px; letter-spacing: .3em; text-transform: uppercase; color: #E9E6E0">Przed</span>
 </div>
-<label for="ba" style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Porównanie przed i po</label>
-<input id="ba" type="range" min="4" max="96" value="50" style="width: 100%; height: 48px; margin-top: 16px; cursor: ew-resize">
+<p style="margin: 18px 0 0; font-size: 14px; color: #8F8A80">Przeciągnij po zdjęciu, żeby porównać.</p>
+
 </section>
 
 <section id="oferta" style="max-width: 1320px; margin: 0 auto; padding: 80px 32px 120px">
@@ -178,6 +187,14 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:44px;heigh
 </div>
 </section>
 
+<section aria-label="tok1o studio" style="max-width: 1320px; margin: 0 auto; padding: 120px 32px 40px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 40px; padding: 64px; border: 1px solid rgba(205,179,139,.35); border-radius: 4px; background: linear-gradient(180deg, #111214, #0A0B0C)">
+<div style="flex: 1 1 520px; min-width: 0"><p style="margin: 0 0 16px; font-size: 13px; letter-spacing: .32em; text-transform: uppercase; color: #CDB38B">tok1o studio</p>
+<h2 class="x" style="margin: 0; font-weight: 500; font-size: clamp(34px, 4vw, 60px); line-height: 1.02; letter-spacing: -.02em">Podoba Ci się ta strona?<br><span style="color: #CDB38B">Zrobimy taką dla Ciebie.</span></h2>
+<p style="margin: 24px 0 0; max-width: 560px; color: #A9A49A">Projekt pod Twój styl i Twoje zdjęcia, ceny widoczne od razu i rezerwacja bez pisania w wiadomościach. Najpierw widzisz projekt, płacisz za kod dopiero po akceptacji.</p></div>
+<a href="https://ig.me/m/tok1o.studio" class="cta" style="display: inline-flex; align-items: center; gap: 14px; background: #CDB38B; color: #08090A; font-weight: 500; font-size: 17px; padding: 20px 30px; border-radius: 999px; text-decoration: none">Napisz „STRONA” na Instagramie <span aria-hidden="true">→</span></a>
+</div>
+</section>
 <footer style="max-width: 1320px; margin: 0 auto; padding: 40px 32px 56px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; font-size: 13px; color: #8F8A80">
 <span class="x" style="font-weight: 600; letter-spacing: .42em; color: #E9E6E0">LUSTRO</span>
 <span>Demo tok1o studio. Nazwa i ceny fikcyjne, zdjęcia z Unsplash, efekt przed/po zasymulowany.</span>
@@ -205,7 +222,7 @@ function sum(){var b=base.filter(function(x){return x[0]===st.chosen})[0];docume
 document.getElementById('pack').value=st.chosen;
 document.getElementById('pack').onchange=function(e){st.chosen=e.target.value;sum()};
 document.getElementById('send').onclick=function(){document.getElementById('form').hidden=true;document.getElementById('sent').hidden=false};
-var ba=document.getElementById('ba');ba.oninput=function(){var p=+ba.value;document.getElementById('baClip').style.width=p+'%';document.getElementById('baImg').style.width=(10000/p)+'%';document.getElementById('baLine').style.left=p+'%'};
+var ba=document.getElementById('ba');ba.oninput=function(){var p=+ba.value;document.getElementById('baClip').style.width=p+'%';document.getElementById('baImg').style.width=(10000/p)+'%';document.getElementById('baLine').style.left=p+'%';document.getElementById('baKnob').style.left=p+'%'};
 render();
 })();
 </script>
